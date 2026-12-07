@@ -1,0 +1,20 @@
+{
+  "name": "gripcontrol",
+  "package": "gripcontrol",
+  "version": "1.0.0",
+  "title": "مكتبة gripcontrol — مكتبة gripcontrol للغة APL للغة APL",
+  "description": "مكتبة gripcontrol للغة APL. كلمات عربية للغة APL تلف حزمة gripcontrol.",
+  "entry": "gripcontrol_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gripcontrol"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gripcontrol"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gripcontrol"
+}
