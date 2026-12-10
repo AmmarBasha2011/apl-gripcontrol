@@ -3,7 +3,7 @@
  "package": "gripcontrol",
  "version": "1.0.0",
  "title": "مكتبة gripcontrol للغة APL",
- "description": "مكتبة gripcontrol للغة APL. كلمات عربية للغة APL تلف حزمة gripcontrol.",
+ "description": "التعامل مع بروتوكول GRIP للبثّ بأسماء عربية: القنوات وتعليق الطلبات.",
  "entry": "gripcontrol_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
